@@ -43,115 +43,98 @@
 </header>
 <div class="row">
         <div class="col-12 text-center">
-            <h2>La teva pròxima història comença aquí</h2>
-            <p>Tria què t'agradaria viure, prepara la motxilla i deixa espai per a les sorpreses. A Rumboo t'ajudem a trobar experiències que faran del teu viatge un record per sempre.</p>
+            <h1>Crea el teu compte Rumboo</h1>
+            <p>Organitza els teus pròxims viatges, guarda les teves preferències i deixa que Rumboo et connecti amb experiències úniques arreu del món.</p>
         </div>
       </div>
-      <form class="row g-3" data-bs-validate>
-  <div class="form-field col-12 md:col-6">
-    <label for="nomViatger" class="form-label">Nom i cognoms</label>
-    <input type="text" class="form-control" id="nomViatger" autocomplete="name" required aria-describedby="nomViatgerFeedback">
-    <div id="nomViatgerFeedback" class="tooltip invalid-tooltip">Introdueix el teu nom i cognoms.</div>
-  </div>
-  <div class="form-field col-12 md:col-6">
-    <label for="correuViatger" class="form-label">Correu electrònic</label>
-    <input type="email" class="form-control" id="correuViatger" autocomplete="email" required aria-describedby="correuViatgerFeedback">
-    <div id="correuViatgerFeedback" class="tooltip invalid-tooltip">Introdueix una adreça electrònica vàlida.</div>
-  </div>
-  <div class="form-field col-12 md:col-6">
-    <label for="telefonViatger" class="form-label">Telèfon de contacte</label>
-    <input type="tel" class="form-control" id="telefonViatger" autocomplete="tel" aria-describedby="telefonViatgerHelp">
-    <small id="telefonViatgerHelp" class="form-text">El farem servir només per contactar amb tu sobre el viatge.</small>
-  </div>
-  <div class="form-field col-12 md:col-6">
-    <label for="dataNaixement" class="form-label">Data de naixement</label>
-    <input type="date" class="form-control" id="dataNaixement" max="" required aria-describedby="dataNaixementFeedback">
-    <div id="dataNaixementFeedback" class="tooltip invalid-tooltip">Només poden enviar el formulari les persones majors d'edat.</div>
-  </div>
-  <div class="form-field col-12 md:col-6">
-    <label for="paisDesti" class="form-label">País de destinació</label>
-    <select class="form-control" id="paisDesti" required aria-describedby="paisDestiFeedback">
-      <option selected disabled value="">Tria un país</option>
-      <option>Espanya</option>
-      <option>França</option>
-      <option>Itàlia</option>
-      <option>Portugal</option>
-      <option>Regne Unit</option>
-      <option>Grècia</option>
-      <option>Estats Units</option>
-      <option>Mèxic</option>
-      <option>Japó</option>
-      <option>Tailàndia</option>
-      <option>Marroc</option>
-      <option>Turquia</option>
-<script>
-// 1. Código de prueba 
-const municipisPerPais = {
-  espanya: {"Andalucia": ["Sevilla", "Málaga", "Granada"], "Catalunya": ["Barcelona", "Girona", "Lleida"]},
-  frança: {"Île-de-France": ["París", "Versalles"], "Provence-Alpes-Côte d'Azur": ["Marsella", "Niza"]},
-  itàlia: {"Lombardia": ["Milán", "Bérgamo"], "Toscana": ["Florencia", "Pisa"]},
-  portugal: {"Lisboa": ["Lisboa", "Sintra"], "Porto": ["Porto", "Braga"]},
-  regne unit: {"Anglaterra": ["Londres", "Manchester"]},
-  marroc: {"Marruecos": ["Marrakech", "Casablanca"]},
-  turquia: {"Estambul": ["Estambul", "Ankara"]}
-};
-{
-const selectPais = document.getElementById("paisDesti");
-const selectMunicipi = document.getElementById("municipiDesti");
-}
+      <form id="formulariAlta" class="row g-3 rumboo-form-container" novalidate>
+  <h2 class="col-12 text-center">Alta de nou viatger</h2>
+  <p class="col-12 text-center">Completa les dades per començar la teva pròxima aventura amb Rumboo.</p>
 
-</script>
-    </select>
-    <div id="paisDestiFeedback" class="tooltip invalid-tooltip">Selecciona un país de destinació.</div>
-  </div>
-  <div class="form-field col-12 md:col-4">
-    <label for="dataSortida" class="form-label">Data aproximada de sortida</label>
-    <input type="date" class="form-control" id="dataSortida" required aria-describedby="dataSortidaFeedback">
-    <div id="dataSortidaFeedback" class="tooltip invalid-tooltip">Selecciona una data aproximada de sortida.</div>
-  </div>
-  <div class="form-field col-12 md:col-4">
-    <label for="duradaViatge" class="form-label">Durada del viatge</label>
-    <select class="form-control" id="duradaViatge" required aria-describedby="duradaViatgeFeedback">
-      <option selected disabled value="">Selecciona la durada</option>
-      <option>Cap de setmana</option>
-      <option>1 setmana</option>
-      <option>2 setmanes</option>
-      <option>Més de 2 setmanes</option>
-    </select>
-    <div id="duradaViatgeFeedback" class="tooltip invalid-tooltip">Selecciona la durada del viatge.</div>
-  </div>
-  <div class="form-field col-12 md:col-4">
-    <label for="viatgers" class="form-label">Nombre de viatgers</label>
-    <input type="number" class="form-control" id="viatgers" min="1" required aria-describedby="viatgersFeedback">
-    <div id="viatgersFeedback" class="tooltip invalid-tooltip">Indica quantes persones viatjaran.</div>
-  </div>
-  <div class="form-field col-12">
-    <label for="tipusViatge" class="form-label">Quin tipus de viatge t'interessa?</label>
-    <select class="form-control" id="tipusViatge" required aria-describedby="tipusViatgeFeedback">
-      <option selected disabled value="">Tria una opció</option>
-      <option>Relax i platja</option>
-      <option>Cultura i ciutats</option>
-      <option>Aventura i natura</option>
-      <option>Viatge en família</option>
-      <option>Viatge romàntic</option>
-      <option>Creuer</option>
-    </select>
-    <div id="tipusViatgeFeedback" class="tooltip invalid-tooltip">Selecciona el tipus de viatge que t'interessa.</div>
-  </div>
-  <div class="form-field col-12">
-    <label for="detallsViatge" class="form-label">Explica'ns què tens al cap</label>
-    <textarea class="form-control" id="detallsViatge" rows="4" placeholder="Pressupost aproximat, activitats o qualsevol preferència..."></textarea>
-  </div>
-  <div class="form-field col-12">
-    <div class="switch">
-      <input type="checkbox" id="notificacionsViatge" role="switch" switch>
+  <fieldset class="col-12 border-0">
+    <legend>Dades personals</legend>
+    <div class="row g-3">
+      <div class="form-field col-12 md:col-6">
+        <label for="nom" class="form-label">Nom</label>
+        <input type="text" class="form-control" id="nom" name="nom" autocomplete="given-name" required>
+        <div class="invalid-feedback" id="nomError"></div>
+      </div>
+      <div class="form-field col-12 md:col-6">
+        <label for="cognoms" class="form-label">Cognoms</label>
+        <input type="text" class="form-control" id="cognoms" name="cognoms" autocomplete="family-name" required>
+        <div class="invalid-feedback" id="cognomsError"></div>
+      </div>
+      <div class="form-field col-12 md:col-6">
+        <label for="dni" class="form-label">DNI / NIE</label>
+        <input type="text" class="form-control" id="dni" name="dni" maxlength="9" placeholder="12345678A o X1234567L" required>
+        <div class="invalid-feedback" id="dniError"></div>
+      </div>
+      <div class="form-field col-12 md:col-6">
+        <label for="dataNaixement" class="form-label">Data de naixement</label>
+        <input type="date" class="form-control" id="dataNaixement" name="dataNaixement" required>
+        <div class="invalid-feedback" id="dataNaixementError"></div>
+      </div>
     </div>
-    <label for="notificacionsViatge">Vull rebre novetats i ofertes de viatges per correu electrònic</label>
+  </fieldset>
+
+  <fieldset class="col-12 border-0">
+    <legend>Ubicació</legend>
+    <div class="row g-3">
+      <div class="form-field col-12 md:col-6">
+        <label for="provincia" class="form-label">Província</label>
+        <select class="form-control" id="provincia" name="provincia" required>
+          <option selected disabled value="">Selecciona una província</option>
+          <option value="barcelona">Barcelona</option>
+          <option value="girona">Girona</option>
+          <option value="lleida">Lleida</option>
+          <option value="tarragona">Tarragona</option>
+        </select>
+        <div class="invalid-feedback" id="provinciaError"></div>
+      </div>
+      <div class="form-field col-12 md:col-6">
+        <label for="municipi" class="form-label">Municipi</label>
+        <select class="form-control" id="municipi" name="municipi" required disabled>
+          <option selected disabled value="">Primer tria una província</option>
+        </select>
+        <div class="invalid-feedback" id="municipiError"></div>
+      </div>
+    </div>
+  </fieldset>
+
+  <fieldset class="col-12 border-0">
+    <legend>Dades d'accés</legend>
+    <div class="row g-3">
+      <div class="form-field col-12 md:col-6">
+        <label for="email" class="form-label">Correu electrònic</label>
+        <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+        <div class="invalid-feedback" id="emailError"></div>
+      </div>
+      <div class="form-field col-12 md:col-6">
+        <label for="contrasenya" class="form-label">Contrassenya</label>
+        <input type="password" class="form-control" id="contrasenya" name="contrasenya" autocomplete="new-password" required>
+        <div class="invalid-feedback" id="contrasenyaError"></div>
+      </div>
+      <div class="form-field col-12 md:col-6">
+        <label for="confirmarContrasenya" class="form-label">Confirmar contrassenya</label>
+        <input type="password" class="form-control" id="confirmarContrasenya" name="confirmarContrasenya" autocomplete="new-password" required>
+        <div class="invalid-feedback" id="confirmarContrasenyaError"></div>
+      </div>
+    </div>
+  </fieldset>
+
+  <div class="form-field col-12">
+    <div class="form-check">
+      <input type="checkbox" class="form-check-input" id="condicions" name="condicions" required>
+      <label for="condicions" class="form-check-label">Accepto els termes i condicions i les polítiques de viatge de Rumboo</label>
+      <div class="invalid-feedback" id="condicionsError"></div>
+    </div>
   </div>
   <div class="col-12">
-    <button class="btn-solid theme-primary justify-self-start" type="submit">Demana informació del viatge</button>
+    <button class="btn-solid theme-primary" type="submit">Crear el meu compte Rumboo</button>
   </div>
 </form>
+<div id="missatgeFormulari" class="alert alert-danger mt-3" role="alert" aria-live="assertive" hidden></div>
+<div id="confirmacioUsuari" class="card mt-3" role="status" aria-live="polite" hidden></div>
 <footer>
   <div class="container py-4">
     <div class="row g-3">
@@ -172,21 +155,6 @@ const selectMunicipi = document.getElementById("municipiDesti");
         type="module"
         src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js">
     </script>
-    <script>
-      const dataNaixement = document.getElementById("dataNaixement");
-      const avui = new Date();
-      const formatData = data => [
-        data.getFullYear(),
-        String(data.getMonth() + 1).padStart(2, "0"),
-        String(data.getDate()).padStart(2, "0")
-      ].join("-");
-      const limitEdat = formatData(new Date(avui.getFullYear() - 18, avui.getMonth(), avui.getDate()));
-      const missatgeEdat = "Només poden enviar el formulari les persones majors d'edat.";
-
-      dataNaixement.max = formatData(avui);
-      dataNaixement.addEventListener("input", () => {
-        dataNaixement.setCustomValidity(dataNaixement.value > limitEdat ? missatgeEdat : "");
-      });
-    </script>
+        <script src="./script.js"></script>
         </body>
         </html>

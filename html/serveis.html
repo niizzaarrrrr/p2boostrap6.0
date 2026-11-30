@@ -13,6 +13,12 @@
         height: clamp(180px, 40vw, 320px);
         object-fit: cover;
       }
+      html {
+        scroll-behavior: smooth;
+      }
+      [id] {
+        scroll-margin-top: 1.5rem;
+      }
     </style>
 </head>
 <body class="bg-black fg-white">
@@ -51,7 +57,7 @@
   <h1>Serveis per fer el viatge inoblidable</h1>
 </div>
   </div>
-   <div id="carouselMultiple" class="carousel slide container my-4" data-bs-ends="stop" style="max-width: 480px; --bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
+  <div id="carouselMultiple" class="carousel slide container my-4" data-bs-ends="stop" style="max-width: 480px; --bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
   <div class="d-flex justify-content-between align-items-center">
     <h5 class="mb-0 strong">Que t'agradaria fer?</h5>
     <div>
@@ -67,28 +73,28 @@
   </div>
   <div class="carousel-inner">
     <div class="carousel-item active">
-      <a href="../html/serveis.html" aria-label="Veure serveis de fotografia"><img src="../img/airbnb.png" class="d-block w-100 rounded-5" alt="Icona d'una càmera fotogràfica"></a>
+      <a href="#fotografia" aria-label="Veure serveis de fotografia"><img src="../img/airbnb.png" class="d-block w-100 rounded-5" alt="Icona d'una càmera fotogràfica"></a>
       <p class="text-center mt-2 mb-0">Fotografia de viatge</p>
     </div>
     <div class="carousel-item">
-      <a href="../html/serveis.html" aria-label="Veure serveis de xefs"><img src="../img/airbnb2.png" class="d-block w-100 rounded-5" alt="Icona d'ingredients per cuinar"></a>
+      <a href="#xefs" aria-label="Veure serveis de xefs"><img src="../img/airbnb2.png" class="d-block w-100 rounded-5" alt="Icona d'ingredients per cuinar"></a>
       <p class="text-center mt-2 mb-0">Xefs locals</p>
     </div>
     <div class="carousel-item">
-      <a href="../html/experiencies.html" aria-label="Veure experiències"><img src="../img/airbnb3.png" class="d-block w-100 rounded-5" alt="Icona d'un tamboret"></a>
+      <a href="#massatges" aria-label="Veure serveis de massatges"><img src="../img/airbnb3.png" class="d-block w-100 rounded-5" alt="Icona d'un tamboret"></a>
       <p class="text-center mt-2 mb-0">Massatges</p>
     </div>
     <div class="carousel-item">
-      <a href="../html/serveis.html" aria-label="Veure propostes de cuina japonesa"><img src="../img/airbnb4.png" class="d-block w-100 rounded-5" alt="Icona d'un plat de sushi"></a>
+      <a href="#menjar-precocinat" aria-label="Veure propostes de menjar precocinat"><img src="../img/airbnb4.png" class="d-block w-100 rounded-5" alt="Icona d'un plat de sushi"></a>
       <p class="text-center mt-2 mb-0">Menjar pre-cocinat</p>
     </div>
     <div class="carousel-item">
-      <a href="../html/serveis.html" aria-label="Veure propostes gastronòmiques"><img src="../img/airbnb5.png" class="d-block w-100 rounded-5" alt="Icona d'unes postres"></a>
+      <a href="#spa" aria-label="Veure serveis de spa"><img src="../img/airbnb5.png" class="d-block w-100 rounded-5" alt="Icona d'unes postres"></a>
       <p class="text-center mt-2 mb-0">Spa</p>
     </div>
   </div>
 </div>
-      <section class="container my-5" aria-labelledby="assessorament-heading">
+      <section id="assessorament" class="container my-5" aria-labelledby="assessorament-heading">
         <div class="row g-4 align-items-center">
           <div class="col-12 md:col-4">
             <img src="../img/carrusel.png" class="img-fluid rounded-5" alt="Assessorament per planificar el teu viatge">
@@ -131,7 +137,7 @@
           </div>
         </div>
       </section>
-      <section class="container my-5" aria-labelledby="fotografs-heading">
+      <section id="fotografia" class="container my-5" aria-labelledby="fotografs-heading">
         <div class="mb-3">
           <h2 id="fotografs-heading">Fotògrafs de viatge destacats</h2>
           <p>Professionals locals per capturar els teus millors moments. Tria l'estil que més encaixa amb el teu viatge.</p>
@@ -173,7 +179,7 @@
         </div>
       </section>
 
-      <section class="container my-5" aria-labelledby="xefs-heading">
+      <section id="xefs" class="container my-5" aria-labelledby="xefs-heading">
         <div class="mb-3">
           <h2 id="xefs-heading">Xefs Destacats</h2>
           <p>Descobreix els sabors de cada destinació amb xefs que cuinen per a tu al teu allotjament. Preus per persona; els menús es poden adaptar.</p>
@@ -211,6 +217,93 @@
                 <a href="../html/formulari.html" class="btn-solid theme-primary">Consultar disponibilitat</a>
               </div>
             </article>
+          </div>
+        </div>
+      </section>
+      <section id="massatges" class="container my-5" aria-labelledby="massatges-heading">
+        <div class="mb-3">
+          <h2 id="massatges-heading">Massatges i relaxació</h2>
+          <p>Relaxa't després del dia amb professionals de l'spa i terapeutes locals a l'allotjament o al centre de la destinació.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 md:col-6 lg:col-4">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Massatge relaxant</h3>
+                <p class="card-text">Una sessió suau per desfer tensions i recuperar energia després del viatge.</p>
+                <p class="card-text mt-auto"><strong>Des de 45 € / sessió</strong></p>
+                <a href="../html/formulari.html" class="btn-solid theme-primary">Reservar massatge</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 md:col-6 lg:col-4">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Massatge terapèutic</h3>
+                <p class="card-text">Tècniques focalitzades a les zones que s'han tensat durant camins, vols o excursions.</p>
+                <p class="card-text mt-auto"><strong>Des de 55 € / sessió</strong></p>
+                <a href="../html/formulari.html" class="btn-solid theme-primary">Consultar disponibilitat</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 md:col-6 lg:col-4">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Circuit de relaxació</h3>
+                <p class="card-text">Massatge i temps de descans en un entorn tranquil preparat per al teu benestar.</p>
+                <p class="card-text mt-auto"><strong>Des de 70 € / persona</strong></p>
+                <a href="../html/formulari.html" class="btn-solid theme-primary">Reservar circuit</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="menjar-precocinat" class="container my-5" aria-labelledby="menjar-precocinat-heading">
+        <div class="mb-3">
+          <h2 id="menjar-precocinat-heading">Menjar pre-cocinat</h2>
+          <p>Comandes preparades per menjar a casa o a l'allotjament amb opcions locals, saludables i sense esforç.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 md:col-4">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Menú local</h3>
+                <p class="card-text">Plats tradicionals preparats per cuiners locals i envasats perquè només els hagis escalfar.</p>
+                <p class="card-text mt-auto"><strong>Des de 18 € / persona</strong></p>
+                <a href="../html/formulari.html" class="btn-solid theme-primary">Demanar menú</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 md:col-4">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Menú saludable</h3>
+                <p class="card-text">Opcions equilibrades amb ingredients frescos i alternatives sense gluten o sense lactosa.</p>
+                <p class="card-text mt-auto"><strong>Des de 16 € / persona</strong></p>
+                <a href="../html/formulari.html" class="btn-solid theme-primary">Triar opció</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 md:col-4">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title">Repartiment a l'allotjament</h3>
+                <p class="card-text">Lliurament programat a la teva hora perquè no hagis de preparar res ni buscar on menjar.</p>
+                <p class="card-text mt-auto"><strong>Consulta el cost segons la destinació</strong></p>
+                <a href="../html/formulari.html" class="btn-solid theme-primary">Sol·licitar repartiment</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="spa" class="container my-5" aria-labelledby="spa-heading">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 md:col-8">
+            <h2 id="spa-heading">Spa i benestar</h2>
+            <p>Gaudeix d'una pausa tranquil·la amb circuits d'aigua, banys terapèutics i tractaments locals adaptats al teu viatge.</p>
+          </div>
+          <div class="col-12 md:col-4 text-md-end">
+            <a href="../html/formulari.html" class="btn-solid theme-primary">Consultar un spa</a>
           </div>
         </div>
       </section>
